@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How does the authentication system work?",
+    "expected_sources": ["auth", "authentication", "login"],
+    "expected_keywords": ["token", "session", "JWT"],
+    "reference_answer": ""
+  },
+  {
+    "question": "What is the database schema for user profiles?",
+    "expected_sources": ["user", "profile", "schema", "database"],
+    "expected_keywords": ["table", "column", "migration"],
+    "reference_answer": ""
+  },
+  {
+    "question": "How do I deploy to production?",
+    "expected_sources": ["deploy", "production", "CI", "infrastructure"],
+    "expected_keywords": ["docker", "AWS", "ECS"],
+    "reference_answer": ""
+  },
+  {
+    "question": "What AI models are used and why?",
+    "expected_sources": ["AI", "model", "bedrock", "agent"],
+    "expected_keywords": ["Claude", "Bedrock", "embedding"],
+    "reference_answer": ""
+  },
+  {
+    "question": "How does the streaming response system work?",
+    "expected_sources": ["stream", "SSE", "async"],
+    "expected_keywords": ["SSE", "streaming", "token", "ASGI"],
+    "reference_answer": ""
+  }
+]
